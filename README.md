@@ -95,13 +95,13 @@ Expense-Tracker-Web-App
 1. Clone this repository
 
 ```bash
-git clone https://github.com/your-username/Expense-Tracker-Web-App.git
+git clone https://github.com/your-username/Expense-Tracker.git
 ```
 
 2. Open the project folder
 
 ```bash
-cd Expense-Tracker-Web-App
+cd Expense-Tracker
 ```
 
 3. Open `index.html` in your browser.
