@@ -5,6 +5,10 @@ A responsive and interactive **Expense Tracker Web Application** built using **H
 The project uses **Local Storage** to save expense data permanently in the browser, allowing users to access their records even after refreshing the page.
 
 ---
+## 🌐 Live Demo
+
+👉 https://kavitavijay.github.io/Expense-Tracker/
+
 
 ## 🚀 Features
 
