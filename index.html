@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Expense Tracker</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<div class="container">
+
+    <header>
+        <h1>Expense Tracker</h1>
+
+        <button id="themeBtn">
+            🌙 Dark Mode
+        </button>
+    </header>
+
+    <div class="summary">
+
+        <div class="card">
+            <h3>💰 Total Expense</h3>
+            <p id="totalExpense">₹0</p>
+        </div>
+
+        <div class="card">
+            <h3>📋 Entries</h3>
+            <p id="totalEntries">0</p>
+        </div>
+
+        <div class="card">
+            <h3>📅 Monthly Expense</h3>
+            <p id="monthlyReport">₹0</p>
+        </div>
+
+    </div>
+
+    <form id="expenseForm">
+
+        <input
+        type="text"
+        id="title"
+        placeholder="Expense Title"
+        required>
+
+        <input
+        type="number"
+        id="amount"
+        placeholder="Amount"
+        required>
+
+        <select id="category">
+
+            <option>Food</option>
+            <option>Transport</option>
+            <option>Shopping</option>
+            <option>Bills</option>
+            <option>Other</option>
+
+        </select>
+
+        <input type="date" id="date" required>
+
+        <button type="submit">
+            Add Expense
+        </button>
+
+    </form>
+
+    <div class="filter-section">
+
+        <input
+        type="text"
+        id="search"
+        placeholder="Search Expense">
+
+        <select id="filterCategory">
+            <option value="all">All Categories</option>
+            <option value="Food">Food</option>
+            <option value="Transport">Transport</option>
+            <option value="Shopping">Shopping</option>
+            <option value="Bills">Bills</option>
+            <option value="Other">Other</option>
+        </select>
+
+    </div>
+
+    <div class="table-wrapper">
+    <table>
+
+        <thead>
+
+            <tr>
+                <th>Title</th>
+                <th>Amount</th>
+                <th>Category</th>
+                <th>Date</th>
+                <th>Action</th>
+            </tr>
+
+        </thead>
+
+        <tbody id="expenseList"></tbody>
+
+    </table>
+    </div>
+    
+    <div class="chart-container">
+
+        <h2>Expense Breakdown</h2>
+
+        <canvas id="expenseChart"></canvas>
+
+    </div>
+
+    <div class="card">
+        <h3>Monthly Expense Report</h3>
+        <p id="monthlyReport">₹0</p>
+    </div>
+
+</div>
+
+
+
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
